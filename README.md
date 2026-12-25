@@ -72,11 +72,8 @@ Tools and technologies I’ve used across learning, training, and development—
 
 ## Open-Source Journey
 
-I’m at an early stage of open-source development and am actively building the habits needed to contribute consistently. I’m interested in Python, machine learning, data science, scientific computing, research software, data analysis, and developer tooling. I’m preparing for **GSoC 2027** and learning agent-based modelling and Mesa as a direction for exploration—not claiming selection, affiliation, or accepted contributions.
-
-My approach is to understand a project before proposing changes: read its documentation and contribution guidelines, reproduce behavior, improve tests or documentation where useful, and make focused changes that are easy to review. I want to learn from issue discussions, code review, mentors, and distributed teams—and to incorporate feedback with care.
-
-> I believe meaningful open-source contributions begin with understanding, collaboration, consistency, and a willingness to learn.
+I’m learning about open-source development and how collaborative projects work.
+I’m interested in contributing, learning from the community, and continuing to grow.
 
 ## Professional Communities
 
