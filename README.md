@@ -11,7 +11,6 @@
 <a href="https://github.com/rounakghosh345123"><img src="https://img.shields.io/badge/GitHub-Profile-181717?logo=github&amp;logoColor=white" alt="GitHub profile" /></a>
 <a href="https://www.linkedin.com/in/rounak-ghosh-122360419/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&amp;logoColor=white" alt="LinkedIn profile" /></a>
 <a href="mailto:aec.it.rounakghoshhh@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&amp;logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=rounakghosh345123&amp;style=flat&amp;color=38bdf8&amp;label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
@@ -86,23 +85,6 @@ My community involvement is centered on **IEEE TEMS**, its **Students and Young 
 ## Continuous Learning
 
 I’m working to deepen my Python and machine-learning foundations, improve software engineering and research practices, understand collaborative development, and communicate technical ideas clearly. I’m also exploring engineering management and learning from experienced engineers, researchers, and peers. I explore professional learning resources from IBM, Google, Cisco Networking Academy, and DeepLearning.AI as part of that ongoing development.
-
-## GitHub Activity
-
-<div align="center">
-<a href="https://github.com/rounakghosh345123"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=rounakghosh345123&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub profile statistics" /></a>
-<a href="https://github.com/rounakghosh345123"><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rounakghosh345123&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most-used languages on GitHub" /></a>
-</div>
-
-<div align="center">
-<a href="https://github.com/rounakghosh345123"><img width="70%" src="https://streak-stats.demolab.com?user=rounakghosh345123&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" /></a>
-</div>
-
-<div align="center">
-<a href="https://github.com/rounakghosh345123"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rounakghosh345123&amp;theme=tokyonight" alt="GitHub profile summary and contribution activity" /></a>
-</div>
-
-*These cards are served by external services and reflect the data those services can access; my [GitHub profile](https://github.com/rounakghosh345123) is the source of truth.*
 
 ## Contact
 
